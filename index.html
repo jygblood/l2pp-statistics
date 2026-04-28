@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>L2PP Statistics</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            margin-top: 80px;
+            background: grey;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        #count {
+            font-size: 80px;
+            margin: 20px 0;
+            color: white;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 12px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .inc { background: #28a745; color: white; }
+        .dec { background: #dc3545; color: white; }
+        .reset { background: #6c757d; color: white; }
+    </style>
+</head>
+<body>
+    <h1>Test</h1>
+    <div id="count">0</div>
+
+    <button class="inc" onclick="change(1)">+1</button>
+    <button class="dec" onclick="change(-1)">-1</button>
+    <button class="reset" onclick="reset()">Reset</button>
+
+    <script>
+        let count = 0;
+
+        function update() {
+            document.getElementById("count").innerText = count;
+        }
+
+        function change(amount) {
+            count += amount;
+            update();
+        }
+
+        function reset() {
+            count = 0;
+            update();
+        }
+    </script>
+</body>
+</html>
